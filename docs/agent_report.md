@@ -143,7 +143,9 @@ Notes:
 ## 5. Limitations
 
 - The rules are regular expressions on words. A policy question that contains "late" (for example "What happens if my order is late?") with no order ID in memory is caught by rule 6 and the agent asks for an order ID, instead of searching the policies. A message with a valid order ID plus a policy question (for example "ORD000266 refund timeline") is handled by rule 3 and only gets the delay answer.
-- `predict_refund_risk` exists in `src/tools.py` and works (ORD000266 gets probability 0.8471, flagged at the 0.2 threshold), but none of the rules call it. It is used by the API in Part F.
+
+- `predict_refund_risk` exists in `src/tools.py` and works (ORD000266 gets probability 0.8471, flagged at the 0.2 threshold), but none of the agent's rules call it. The API endpoint `/predict-risk` calls `predict_one` directly, not this tool.
+
 - Only these 12 turns and 8 scenarios were tested. They were written together with the rules, so passing them shows the rules do what they were written to do. It is not evidence that the agent handles customers in general.
 - The category from `classify_ticket` is recorded for every message but only appears in the Thought text for rule 8. It does not change which tool is called.
 

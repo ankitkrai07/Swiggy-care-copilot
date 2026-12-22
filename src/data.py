@@ -1,3 +1,5 @@
+"""Reading, auditing and cleaning the raw care data (Part A)."""
+
 from pathlib import Path
 
 import pandas as pd

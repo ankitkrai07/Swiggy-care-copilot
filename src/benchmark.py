@@ -1,3 +1,9 @@
+"""Timing for predict_one and predict_batch (Part F).
+
+Run with:  python -m src.benchmark
+Adds a Timing section to docs/api_log.md, so run src.api_log first.
+"""
+
 import tempfile
 import time
 from pathlib import Path

@@ -1,9 +1,3 @@
-"""Part B tasks 6 to 9: threshold costs, L1 vs L2, importances, fairness,
-the model registry and the predict_one / predict_batch agreement check.
-
-Run with: python -m src.evaluate
-Needs models/model_v1.pkl and models/model_v2.pkl from python -m src.train.
-"""
 import tempfile
 from datetime import date
 from pathlib import Path

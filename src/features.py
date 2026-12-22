@@ -1,8 +1,3 @@
-"""Feature engineering on the cleaned orders (Part A).
-
-No scaling happens here on purpose. Scaling is done inside the model
-pipeline in Part B so it is fitted on the training rows only.
-"""
 import pandas as pd
 
 from src.data import PROCESSED_DIR

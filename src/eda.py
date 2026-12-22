@@ -1,6 +1,3 @@
-"""Writes docs/eda_findings.md from the cleaned orders.  Run:
-    python -m src.eda
-"""
 import pandas as pd
 
 from src.data import PROCESSED_DIR, ROOT, iqr_fences

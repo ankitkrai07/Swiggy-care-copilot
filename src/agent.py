@@ -1,4 +1,3 @@
-"""The care agent: perceive, reason, act, observe (Part E)."""
 import re
 
 from src.llm import MIN_SCORE, build_prompt, mock_llm

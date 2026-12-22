@@ -1,6 +1,3 @@
-"""Writes docs/data_audit.md.  Run after src.data and src.features:
-    python -m src.audit_report
-"""
 import platform
 
 import numpy as np

@@ -1,10 +1,3 @@
-"""Sends sample requests to the running API and writes docs/api_log.md (Part F).
-
-Start the server in another window first:
-    uvicorn app:app --host 127.0.0.1 --port 8000
-Then run:
-    python -m src.api_log
-"""
 import json
 import time
 

@@ -1,6 +1,3 @@
-"""Runs the 12-turn session and the 8 scenarios for Part E.
-Run with: python -m src.eval_agent
-"""
 from src.agent import run_agent
 from src.memory import MAX_CONTEXT_TOKENS, Memory
 

@@ -1,3 +1,8 @@
+"""Prompt building, a deterministic mock LLM and answer() (Part D).
+
+Run with: python -m src.llm   (writes prompts/system_prompt.md)
+"""
+
 import re
 
 from src.data import ROOT

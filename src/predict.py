@@ -1,3 +1,9 @@
+"""Load the saved models and score orders (Part B task 9).
+
+The functions take cleaned orders (the columns of orders_clean.csv, without
+refund_requested) and build the same features that were used in training.
+"""
+
 import joblib
 import pandas as pd
 

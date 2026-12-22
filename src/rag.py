@@ -1,3 +1,9 @@
+"""Policy chunking, embeddings, a plain-file vector store and retrieval (Part D).
+
+Run with: python -m src.rag
+Builds the two stores in data/processed/ and prints the chunk counts.
+"""
+
 import json
 import re
 

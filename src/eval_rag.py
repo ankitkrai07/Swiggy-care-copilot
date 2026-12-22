@@ -1,3 +1,8 @@
+"""Part D evaluation: cosine check, retrieval hit rates and the hallucination check.
+
+Run with: python -m src.eval_rag   (after python -m src.rag)
+"""
+
 import numpy as np
 import pandas as pd
 from sklearn.metrics.pairwise import cosine_similarity

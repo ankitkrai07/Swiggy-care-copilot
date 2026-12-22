@@ -1,3 +1,7 @@
+"""Generate the synthetic Swiggy-style care dataset.  Run:  python src/generate_data.py
+Writes data/raw/orders.csv, data/raw/tickets.csv, data/raw/policies.md (seed fixed)."""
+
+
 import os
 import numpy as np
 import pandas as pd

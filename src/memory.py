@@ -1,3 +1,5 @@
+"""Conversation memory: a turn buffer, key facts and a vector store of user turns."""
+
 import re
 
 import numpy as np

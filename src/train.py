@@ -1,8 +1,3 @@
-"""Part B tasks 2 to 5: split, baselines, model comparison and tuning.
-
-Run with: python -m src.train
-The threshold, L1, fairness and versioning steps live in src/evaluate.py.
-"""
 import joblib
 import pandas as pd
 from sklearn.dummy import DummyClassifier

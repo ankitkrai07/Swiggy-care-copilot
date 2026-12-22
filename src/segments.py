@@ -1,8 +1,3 @@
-"""Customer segments with K-Means (Part B, task 1).
-
-One row per customer, three behaviour columns, standardised, then K-Means.
-The segment is attached to every order of that customer.
-"""
 import joblib
 import pandas as pd
 from sklearn.cluster import KMeans

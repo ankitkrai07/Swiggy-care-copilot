@@ -1,8 +1,3 @@
-"""Part C: text preprocessing report numbers and the two ticket classifiers.
-
-Run with: python -m src.train_text
-Saves models/ticket_tfidf_v1.pkl and models/ticket_mlp_v1.pt.
-"""
 from collections import Counter
 
 import joblib

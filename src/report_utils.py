@@ -1,4 +1,3 @@
-"""Small helper used by the report scripts to turn tables into Markdown."""
 import pandas as pd
 
 

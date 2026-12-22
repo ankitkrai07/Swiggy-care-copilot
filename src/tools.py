@@ -1,4 +1,3 @@
-"""Tools the care agent can call. Every tool returns a plain dict."""
 import re
 
 import pandas as pd

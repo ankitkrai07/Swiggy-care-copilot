@@ -539,13 +539,13 @@ Measured on this machine (CPU only) with the model already loaded. One run of
 
 | method | orders scored | total time (ms) | time per order (ms) |
 |---|---|---|---|
-| predict_one, average of 100 calls | 100 | 735.0 | 7.350 |
-| predict_one in a loop over all 4,000 orders (estimate: average x 4,000) | 4,000 | 29400.3 | 7.350 |
-| predict_batch, one call on all 4,000 orders | 4,000 | 51.4 | 0.013 |
+| predict_one, average of 100 calls | 100 | 805.9 | 8.059 |
+| predict_one in a loop over all 4,000 orders (estimate: average x 4,000) | 4,000 | 32235.2 | 8.059 |
+| predict_batch, one call on all 4,000 orders | 4,000 | 46.2 | 0.012 |
 
 Which one to use:
 
-- predict_one took 7.35 ms per order and predict_batch took 0.013 ms per order, so the batch is about 572 times cheaper per order. Probably the features, the segment lookup and the model run once on a whole table instead of 4,000 times on a single row.
+- predict_one took 8.06 ms per order and predict_batch took 0.012 ms per order, so the batch is about 697 times cheaper per order. Probably the features, the segment lookup and the model run once on a whole table instead of 4,000 times on a single row.
 - A nightly job should use predict_batch. It scores 4,000 orders in 0.05 s, nobody is waiting for the result, and the output is a file of probabilities and flags for the next day.
-- Live chat should use predict_one. The customer is waiting on one order, 7.35 ms is small next to the rest of the reply, and waiting to collect a batch would only add delay.
+- Live chat should use predict_one. The customer is waiting on one order, 8.06 ms is small next to the rest of the reply, and waiting to collect a batch would only add delay.
 - These timings are for the model alone on one laptop. A request to the API also pays for JSON handling and, for /ask, the embedding model, so see the request times above for those.
